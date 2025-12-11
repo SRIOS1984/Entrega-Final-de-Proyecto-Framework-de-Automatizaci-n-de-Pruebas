@@ -27,6 +27,8 @@ El código está organizado siguiendo buenas prácticas de modularización:
 * `reports/`: Resultados de las ejecuciones (HTML y Screenshots).
 
 4) Instalación y Configuración
+https://github.com/SRIOS1984/Entrega-Final-de-Proyecto-Framework-de-Automatizaci-n-de-Pruebas/tree/main/pre-entrega-automation-testing
 
 1. **Clonar el Repositorio:**
    ```bash
+
